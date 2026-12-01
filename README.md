@@ -70,6 +70,7 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 
 - [Apache DataFusion](https://github.com/datafusion-contrib/datafusion-table-providers/) - ADBC table provider for DataFusion.
 - [Dagster](https://docs.dagster.io/integrations/libraries/adbc) - ADBC resource for Dagster.
+- [DuckDB](https://duckdb.org/community_extensions/extensions/adbc) - DuckDB extension for DuckDB.
 
 ## Resources
 
