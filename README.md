@@ -22,6 +22,7 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 
 ## Drivers
 
+- [Amazon Athena](https://github.com/adbc-drivers/amazon-athena) - ADBC driver for Amazon Athena.
 - [Amazon Redshift](https://github.com/adbc-drivers/redshift) - ADBC driver for Amazon Redshift developed by Columnar.
 - [Apache Cassandra](https://github.com/adbc-drivers/cassandra) - ADBC driver for Apache Cassandra developed by the ADBC Driver Foundry.
 - [Apache DataFusion](https://github.com/adbc-drivers/datafusion) - ADBC driver for Apache DataFusion developed by the ADBC Driver Foundry.
@@ -36,10 +37,13 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 - [DuckDB Quack](https://github.com/adbc-drivers/quack) - ADBC driver for DuckDB Quack developed by the ADBC Driver Foundry.
 - [Exasol](https://github.com/exasol-labs/exarrow-rs) - ADBC driver for Exasol developed by Exasol Labs.
 - [Firebolt](https://github.com/adbc-drivers/firebolt) - ADBC driver for Firebolt developed by the ADBC Driver Foundry.
+- [IBM Db2](https://github.com/adbc-drivers/db2) - ADBC driver for IBM Db2.
+- [Kinetica](https://github.com/adbc-drivers/kinetica) - ADBC driver for Kinetica developed by Kinetica DB, Inc.
 - [MariaDB](https://github.com/adbc-drivers/mariadb) - ADBC driver for MariaDB developed by the ADBC Driver Foundry.
 - [Microsoft SQL Server](https://github.com/adbc-drivers/mssql) - ADBC driver for Microsoft SQL Server developed by Columnar.
 - [MotherDuck](https://github.com/adbc-drivers/motherduck) - ADBC driver for MotherDuck developed by the ADBC Driver Foundry with support from MotherDuck.
 - [MySQL](https://github.com/adbc-drivers/mysql) - ADBC Driver for MySQL developed by the ADBC Driver Foundry.
+- [Oracle Database](https://github.com/adbc-drivers/oracle) - ADBC driver for Oracle Database developed by the ADBC Driver Foundry.
 - [PostgreSQL](https://github.com/apache/arrow-adbc/tree/main/c/driver/postgresql) - ADBC driver for PostgreSQL developed under the Apache Software Foundation.
 - [Presto](https://github.com/adbc-drivers/presto) - ADBC Driver for Presto developed by the ADBC Driver Foundry.
 - [SingleStore](https://github.com/singlestore-labs/singlestore-adbc-connector) - ADBC driver for SingleStore developed by SingleStore.
