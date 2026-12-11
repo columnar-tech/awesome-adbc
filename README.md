@@ -46,6 +46,7 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 - [Oracle Database](https://github.com/adbc-drivers/oracle) - ADBC driver for Oracle Database developed by the ADBC Driver Foundry.
 - [PostgreSQL](https://github.com/apache/arrow-adbc/tree/main/c/driver/postgresql) - ADBC driver for PostgreSQL developed under the Apache Software Foundation.
 - [Presto](https://github.com/adbc-drivers/presto) - ADBC Driver for Presto developed by the ADBC Driver Foundry.
+- [Singdata Lakehouse](https://github.com/adbc-drivers/singdata) - ADBC Driver for Singdata Lakehouse.
 - [SingleStore](https://github.com/singlestore-labs/singlestore-adbc-connector) - ADBC driver for SingleStore developed by SingleStore.
 - [Snowflake](https://github.com/adbc-drivers/snowflake) - ADBC driver for Snowflake developed under the Apache Software Foundation.
 - [SQLite](https://github.com/apache/arrow-adbc/tree/main/c/driver/sqlite) - ADBC driver for SQLite developed under the Apache Software Foundation.
