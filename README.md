@@ -68,6 +68,7 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 
 ## Integrations
 
+- [Apache Airflow](https://airflow.apache.org/registry/providers/apache-arrow/) - ADBC hook for Airflow.
 - [Apache DataFusion](https://github.com/datafusion-contrib/datafusion-table-providers/) - ADBC table provider for DataFusion.
 - [Dagster](https://docs.dagster.io/integrations/libraries/adbc) - ADBC resource for Dagster.
 - [DuckDB](https://duckdb.org/community_extensions/extensions/adbc) - DuckDB extension for DuckDB.
