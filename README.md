@@ -59,6 +59,7 @@ A curated list of awesome [ADBC](https://arrow.apache.org/adbc/current/index.htm
 - [dbt Core v2](https://docs.getdbt.com/docs/dbt-versions/core-upgrade/upgrading-to-v2?version=2.0) - Open source data transformation tool.
 - [dbt Fusion engine](https://docs.getdbt.com/docs/fusion) - The next-generation engine for dbt.
 - [dlt](https://dlthub.com/docs/intro) - Open source Python library that makes data loading easy.
+- [ggsql](https://ggsql.org/) - SQL extension for declarative data visualisation.
 - [Harlequin](https://harlequin.sh/) - SQL IDE for your teminal.
 - [Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric/) - Microsoft's end‑to‑end data platform.
 - [Microsoft Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi/) - Microsoft's business analytics platform.
